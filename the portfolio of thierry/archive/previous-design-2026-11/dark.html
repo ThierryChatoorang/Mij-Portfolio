@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thierry Chatoorang — Software Developer</title>
+  <meta name="description" content="Portfolio van Thierry Chatoorang, software development-student in Rotterdam. Bekijk projecten zoals Atelier NooMaa, CineTrack, Studio Lime 3.0 en AI Code Reviewer.">
+  <meta name="author" content="Thierry Chatoorang">
+  <meta name="theme-color" content="#080907">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:title" content="Thierry Chatoorang — Software Developer">
+  <meta property="og:description" content="Software development-student in Rotterdam. Vijf projecten, één manier van werken.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portret van Thierry Chatoorang met de tekst Software Developer">
+  <meta property="og:locale" content="nl_NL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thierry Chatoorang — Software Developer">
+  <meta name="twitter:description" content="Software development-student in Rotterdam. Vijf projecten, één manier van werken.">
+  <meta name="twitter:image" content="assets/img/og-cover.jpg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/dark.css">
+
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var savedLang = localStorage.getItem('tc-lang');
+      if (savedLang === 'en') document.documentElement.lang = 'en';
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Ga naar de inhoud</a>
+
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+  <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Thierry Chatoorang — naar boven">
+        <span class="brand-mark" aria-hidden="true">TC</span>
+        <span class="brand-name">Thierry<br>Chatoorang</span>
+      </a>
+
+      <nav class="nav" aria-label="Hoofdnavigatie" data-i18n-attr="aria-label:nav.aria">
+        <a href="#work" data-nav="work" data-i18n="nav.work">Werk</a>
+        <a href="#about" data-nav="about" data-i18n="nav.about">Over mij</a>
+        <a href="#skills" data-nav="skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <span class="header-status"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.availability">Open voor stage</span></span>
+        <div class="lang-switch" role="group" aria-label="Taal wisselen" data-i18n-attr="aria-label:lang.aria">
+          <button type="button" data-set-lang="nl" aria-pressed="true" class="is-active">NL</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="design-switch" href="index.html" aria-label="Lichte editie" data-i18n-attr="aria-label:design.switchToLight">
+          <span data-i18n="design.shortLight">Licht</span>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu openen" data-i18n-attr="aria-label:nav.menuOpen">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-menu aria-hidden="true" inert>
+    <nav class="menu-nav" aria-label="Menu" data-i18n-attr="aria-label:nav.menuLabel">
+      <a href="#work"><span>01</span><span data-i18n="nav.work">Werk</span></a>
+      <a href="#about"><span>02</span><span data-i18n="nav.about">Over mij</span></a>
+      <a href="#skills"><span>03</span><span data-i18n="nav.skills">Skills</span></a>
+      <a href="#contact"><span>04</span><span data-i18n="nav.contact">Contact</span></a>
+    </nav>
+    <div class="menu-foot">
+      <div>
+        <div class="menu-foot__label" data-i18n="contact.emailCta">Stuur een mail</div>
+        <a class="menu-mail" href="mailto:chatoorangthie@gmail.com">chatoorangthie@gmail.com</a>
+      </div>
+      <div class="menu-socials">
+        <a href="https://github.com/ThierryChatoorang" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/thierry-chatoorang-495844354/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="assets/files/CV-Thierry-Chatoorang.pdf" download data-i18n="nav.cv">CV</a>
+      </div>
+      <a class="menu-design" href="index.html"><span data-i18n="footer.switchLight">Bekijk de lichte editie</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="shell hero-shell">
+        <div class="hero-kicker">
+          <span>Portfolio / 2026</span>
+          <span>Rotterdam / NL</span>
+        </div>
+
+        <h1 class="hero-title" aria-label="Thierry Chatoorang">
+          <span class="line"><span>THIERRY</span></span>
+          <span class="line"><span class="outline">CHATOORANG<span class="hero-asterisk" aria-hidden="true">✳</span></span></span>
+        </h1>
+
+        <div class="hero-body">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Software Development student · Rotterdam</span></p>
+            <p class="hero-lede" data-i18n="hero.lede">Ik ben Thierry Chatoorang, software development-student aan het Techniek College Rotterdam. Ik werk met HTML, CSS, JavaScript, PHP en MySQL — en ik zoek een stageplek waar ik écht aan producten kan bouwen.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#work">
+                <span data-i18n="hero.cta1">Bekijk mijn werk</span>
+                <span class="btn__arrow" aria-hidden="true">↓</span>
+              </a>
+              <a class="btn btn--ghost" href="mailto:chatoorangthie@gmail.com?subject=Stageaanvraag%20—%20Thierry%20Chatoorang">
+                <span data-i18n="hero.cta2">Stage aanvragen</span>
+                <span class="btn__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="btn btn--text" href="assets/files/CV-Thierry-Chatoorang.pdf" download>
+                <span data-i18n="hero.cv">Download cv</span> <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+
+            <dl class="hero-meta">
+              <div>
+                <dt data-i18n="hero.roleLabel">Rol</dt>
+                <dd data-i18n="hero.roleValue">Software development student</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.locationLabel">Locatie</dt>
+                <dd data-i18n="hero.locationValue">Rotterdam, NL</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.focusLabel">Focus</dt>
+                <dd data-i18n="hero.focusValue">Front-end &amp; PHP</dd>
+              </div>
+              <div>
+                <dt data-i18n="about.factLanguagesLabel">Talen</dt>
+                <dd>NL · EN</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-visual">
+            <figure class="portrait-dark">
+              <img src="assets/img/portrait-bw.webp" alt="Portret van Thierry Chatoorang in Rotterdam" width="1280" height="1600" fetchpriority="high" data-i18n-attr="alt:hero.portraitAlt">
+              <figcaption>
+                <span data-i18n="hero.portraitCaption">Rotterdam · 2026</span>
+                <span>TC / 01</span>
+              </figcaption>
+            </figure>
+            <div class="hero-stamp" aria-hidden="true"><span data-i18n="hero.stamp">OPEN VOOR STAGE</span></div>
+          </aside>
+        </div>
+
+        <a class="hero-scroll" href="#work">
+          <span aria-hidden="true">↓</span>
+          <span data-i18n="hero.scroll">Scroll om te ontdekken</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span data-i18n="marquee.available">Beschikbaar voor stage</span><i>✳</i>
+          <span>Software development</span><i>✳</i>
+          <span>Rotterdam, NL</span><i>✳</i>
+          <span>HTML / CSS / JS</span><i>✳</i>
+          <span>PHP / MySQL</span><i>✳</i>
+          <span>React / TypeScript</span><i>✳</i>
+          <span>Laravel / Filament</span><i>✳</i>
+          <span>OpenAI</span><i>✳</i>
+          <span data-i18n="marquee.build">Bouwen aan het web</span><i>✳</i>
+        </div>
+        <div class="marquee__group">
+          <span data-i18n="marquee.available">Beschikbaar voor stage</span><i>✳</i>
+          <span>Software development</span><i>✳</i>
+          <span>Rotterdam, NL</span><i>✳</i>
+          <span>HTML / CSS / JS</span><i>✳</i>
+          <span>PHP / MySQL</span><i>✳</i>
+          <span>React / TypeScript</span><i>✳</i>
+          <span>Laravel / Filament</span><i>✳</i>
+          <span>OpenAI</span><i>✳</i>
+          <span data-i18n="marquee.build">Bouwen aan het web</span><i>✳</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Work -->
+    <section class="section work" id="work">
+      <div class="shell">
+        <div class="section-head">
+          <p class="section-label" data-reveal><span>01</span><span data-i18n="work.label">Geselecteerd werk</span></p>
+          <div class="section-head-grid">
+            <h2 class="d-title" data-reveal data-i18n-html="dark.workTitle">Werk dat<br><em>blijft staan.</em></h2>
+            <div class="section-head-side" data-reveal data-reveal-delay="1">
+              <p class="section-intro" data-i18n="work.intro">Van een volledige webshop tot een Android-app en een AI-tool. Elk project leerde me iets nieuws over bouwen, testen en keuzes maken.</p>
+              <span class="count-pill" data-i18n="work.count">05 projecten</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 01 — Atelier NooMaa -->
+        <article class="flagship" data-reveal data-spotlight>
+          <div class="flagship-bar">
+            <span><span class="accent">01</span> / <span data-i18n="work.flagship">Uitgelicht project</span></span>
+            <span data-i18n="p1.category">Full-stack · E-commerce</span>
+          </div>
+          <div class="flagship-title-row">
+            <h3 class="flagship-title">Atelier NooMaa</h3>
+            <span class="flagship-year" data-i18n="p1.year">2026 — nu</span>
+          </div>
+          <p class="flagship-tagline" data-i18n="p1.tagline">Eén modulaire bank, eindeloos veel opstellingen.</p>
+
+          <div class="flagship-media">
+            <img src="assets/img/atelier-noomaa.webp" alt="Screenshot van de Atelier NooMaa homepage met een modulaire bank" width="1920" height="956" loading="lazy" decoding="async" data-i18n-attr="alt:p1.alt">
+            <span class="status-badge"><span class="status-dot" aria-hidden="true"></span><span data-i18n="p1.status">In ontwikkeling · oplevering jan 2027</span></span>
+          </div>
+
+          <div class="flagship-info">
+            <p class="flagship-desc" data-i18n="p1.desc">Atelier NooMaa verkoopt één modulaire bank: Bank nr. 1. Ik bouw mee aan de complete klantreis — van homepage en configurator tot winkelmand, checkout en beheer. Klanten kiezen zitplaatsen, uiteinden, voetenbank, stof en kleur; de server berekent altijd opnieuw de prijs.</p>
+            <ul class="flagship-points">
+              <li data-i18n="p1.b1">Configurator met live prijsopbouw en deelbare URL</li>
+              <li data-i18n="p1.b2">React/TypeScript-frontend, Laravel &amp; Filament-backend</li>
+              <li data-i18n="p1.b3">MySQL-database en Mollie iDEAL | Wero-testbetaling</li>
+              <li data-i18n="p1.b4">Nederlands en Engels, responsive en toegankelijk</li>
+            </ul>
+            <dl class="facts">
+              <div>
+                <dt data-i18n="work.role">Rol</dt>
+                <dd data-i18n="p1.role">Developer &amp; projectleider</dd>
+              </div>
+              <div>
+                <dt data-i18n="work.year">Jaar</dt>
+                <dd data-i18n="p1.year">2026 — nu</dd>
+              </div>
+              <div>
+                <dt data-i18n="work.stack">Stack</dt>
+                <dd>React · TypeScript<br>Laravel · MySQL<br>Mollie · Filament</dd>
+              </div>
+            </dl>
+          </div>
+
+          <p class="flagship-note">
+            <span data-i18n="work.private">Privérepository</span>
+            <span aria-hidden="true">·</span>
+            <span data-i18n="p1.note">Ik laat de configurator en checkout graag live zien tijdens een gesprek.</span>
+            <a href="mailto:chatoorangthie@gmail.com?subject=Demo%20Atelier%20NooMaa"><span data-i18n="work.askDemo">Vraag naar een demo</span> ↗</a>
+          </p>
+        </article>
+
+        <div class="project-grid">
+          <!-- 02 — WeatherWatchers -->
+          <article class="project-card" data-reveal data-spotlight>
+            <a class="project-cover" href="https://github.com/ThierryChatoorang/WeatherWatchers" target="_blank" rel="noopener noreferrer" aria-label="WeatherWatchers — GitHub" data-cursor="View">
+              <span class="cover-num">02</span>
+              <span class="cover-arrow" aria-hidden="true">↗</span>
+              <div class="cover--weather" role="img" aria-label="Impressie van de WeatherWatchers Android-app">
+                <div class="weather-phone">
+                  <div class="weather-status"><span>9:41</span><span>●●●</span></div>
+                  <div class="weather-head">
+                    <img src="assets/img/weatherwatchers-logo.png" alt="" width="128" height="128" loading="lazy">
+                    <span>WeatherWatchers</span>
+                  </div>
+                  <div class="weather-input">Voer een stad in...</div>
+                  <div class="weather-btn">Haal weer op</div>
+                  <div class="weather-panel">
+                    <span class="weather-city">Paramaribo</span>
+                    <span class="weather-temp">31<small>°C</small></span>
+                    <span class="weather-desc">Licht bewolkt</span>
+                    <div class="weather-stats">
+                      <span>Regen: Nee, het is droog</span>
+                      <span>Wind: 4,2 m/s</span>
+                      <span>Luchtvochtigheid: 74%</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="weather-note">Android · Kotlin</span>
+              </div>
+            </a>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3 class="project-title">WeatherWatchers</h3>
+                <span class="project-year" data-i18n="p2.year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n="p2.desc">Een Android-weerapp met accountflow en live weerdata. Gebruikers loggen in, zoeken een stad en zien direct temperatuur, weeromschrijving, regen, wind en luchtvochtigheid. De app haalt data op via de OpenWeatherMap API en bewaart accounts lokaal.</p>
+              <ul class="tags"><li>Kotlin</li><li>Android SDK</li><li>Volley</li><li>OpenWeather</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/ThierryChatoorang/WeatherWatchers" target="_blank" rel="noopener noreferrer"><span data-i18n="work.viewCode">Bekijk code</span> ↗</a>
+                <span><span data-i18n="p2.category">Android-app</span> · <span data-i18n="p2.status">Afgerond</span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 — CineTrack -->
+          <article class="project-card" data-reveal data-spotlight>
+            <a class="project-cover" href="https://github.com/ThierryChatoorang/CINETRACK-3" target="_blank" rel="noopener noreferrer" aria-label="CineTrack — GitHub" data-cursor="View">
+              <span class="cover-num">03</span>
+              <span class="cover-arrow" aria-hidden="true">↗</span>
+              <img src="assets/img/cinetrack.webp" alt="Screenshot van de CineTrack homepage" width="1440" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:p3.alt">
+            </a>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3 class="project-title">CineTrack</h3>
+                <span class="project-year" data-i18n="p3.year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n="p3.desc">Een persoonlijke film- en serielijst. Je zoekt titels via The Movie Database, zet ze op je watchlist en houdt de status bij: wil ik zien, mee bezig of gezien. Inclusief ratings, zoeken en een beveiligde login.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>OOP</li><li>TMDB API</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/ThierryChatoorang/CINETRACK-3" target="_blank" rel="noopener noreferrer"><span data-i18n="work.viewCode">Bekijk code</span> ↗</a>
+                <span><span data-i18n="p3.category">Webapp · API</span> · <span data-i18n="p3.status">Afgerond</span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 — Studio Lime 3.0 -->
+          <article class="project-card" data-reveal data-spotlight>
+            <a class="project-cover" href="https://studio-lime-3-0.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Studio Lime 3.0 — live website" data-cursor="View">
+              <span class="cover-num">04</span>
+              <span class="cover-arrow" aria-hidden="true">↗</span>
+              <img src="assets/img/studio-lime.webp" alt="Screenshot van de Studio Lime 3.0 website" width="1440" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:p4.alt">
+            </a>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3 class="project-title">Studio Lime 3.0</h3>
+                <span class="project-year" data-i18n="p4.year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n="p4.desc">De derde versie van een geanimeerde one-page site voor een creatief studio-concept. Groot typografisch beeld, organische vormen, scroll-reveals en een marquee — gebouwd met HTML, CSS en vanilla JavaScript, zonder framework.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul>
+              <div class="project-links">
+                <a href="https://studio-lime-3-0.vercel.app/" target="_blank" rel="noopener noreferrer"><span data-i18n="work.viewLive">Bekijk live</span> ↗</a>
+                <a href="https://github.com/ThierryChatoorang/studio-lime-3.0" target="_blank" rel="noopener noreferrer"><span data-i18n="work.viewCode">Bekijk code</span> ↗</a>
+                <span><span data-i18n="p4.status">Live</span></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 — AI Code Reviewer -->
+          <article class="project-card" data-reveal data-spotlight>
+            <a class="project-cover" href="https://github.com/ThierryChatoorang/AI-code-review" target="_blank" rel="noopener noreferrer" aria-label="AI Code Reviewer — GitHub" data-cursor="View">
+              <span class="cover-num">05</span>
+              <span class="cover-arrow" aria-hidden="true">↗</span>
+              <img src="assets/img/ai-code-review.webp" alt="Screenshot van de AI Code Reviewer interface" width="1440" height="1000" loading="lazy" decoding="async" data-i18n-attr="alt:p5.alt">
+            </a>
+            <div class="project-content">
+              <div class="project-title-row">
+                <h3 class="project-title">AI Code Reviewer</h3>
+                <span class="project-year" data-i18n="p5.year">2026</span>
+              </div>
+              <p class="project-desc" data-i18n="p5.desc">Een webapp waarin je een codebestand uploadt en direct feedback krijgt van GPT-4. De tool signaleert bugs en security-issues, geeft performance-tips en best practices, en stuurt een verbeterde versie mee. Resultaten zijn te downloaden als JSON-rapport.</p>
+              <ul class="tags"><li>Node.js</li><li>Express</li><li>OpenAI</li><li>EJS</li></ul>
+              <div class="project-links">
+                <a href="https://github.com/ThierryChatoorang/AI-code-review" target="_blank" rel="noopener noreferrer"><span data-i18n="work.viewCode">Bekijk code</span> ↗</a>
+                <span><span data-i18n="p5.category">AI-tool</span> · <span data-i18n="p5.status">Afgerond</span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-footer" data-reveal>
+          <span data-i18n="work.moreNote">Daar staan ook mijn oefenprojecten en kleinere opdrachten.</span>
+          <a href="https://github.com/ThierryChatoorang" target="_blank" rel="noopener noreferrer"><span data-i18n="work.more">Meer werk op GitHub</span> ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="shell">
+        <p class="section-label" data-reveal><span>02</span><span data-i18n="about.label">Over mij</span></p>
+
+        <div class="about-grid">
+          <div class="about-visual" data-reveal>
+            <figure class="about-portrait">
+              <img src="assets/img/portrait-bw.webp" alt="Thierry Chatoorang in Rotterdam" width="1280" height="1600" loading="lazy" decoding="async" data-i18n-attr="alt:about.portraitAlt">
+              <figcaption>
+                <span data-i18n="about.portraitCaption">Rotterdam, winter 2026</span>
+                <span>TC</span>
+              </figcaption>
+            </figure>
+            <p class="about-caption-note">Paramaribo → Rotterdam<br>Software · people · progress</p>
+          </div>
+
+          <div class="about-copy">
+            <h2 class="about-title" data-reveal data-i18n-html="dark.aboutTitle">Van<br>Paramaribo<br>naar<br><em>Rotterdam.</em></h2>
+            <p class="about-lead" data-reveal data-reveal-delay="1" data-i18n="about.lead">Ik ben Thierry. Ik leer door te bouwen — en ik bouw het liefst dingen die echt gebruikt worden.</p>
+            <div class="about-text" data-reveal data-reveal-delay="2">
+              <p data-i18n="about.p1">Ik begon met HTML en CSS en groeide door naar JavaScript, PHP, OOP en MySQL. Inmiddels bouw ik complete applicaties: van een filmwatchlist met API tot een AI-tool die code analyseert.</p>
+              <p data-i18n="about.p2">Ik werk graag met een heldere structuur, kleine stappen en code die ik later zelf nog teruglees zonder te zuchten. Naast school werk ik parttime in de horeca — daar leer je snel schakelen en met mensen omgaan.</p>
+            </div>
+
+            <div class="about-quote" data-reveal>
+              <span data-i18n="about.quoteLabel">Mijn uitgangspunt</span>
+              <p data-i18n="about.quote">Goede code doet wat hij moet doen. Goede interfaces zorgen dat mensen dat ook snappen.</p>
+            </div>
+
+            <div class="timeline-label" data-i18n="about.timelineLabel">Onderwijs &amp; werk</div>
+            <div class="timeline">
+              <div class="timeline-row" data-reveal>
+                <h4 data-i18n="about.edu1Title">MBO Niveau 4 · Software Development</h4>
+                <span class="timeline-meta" data-i18n="about.edu1Meta">Techniek College Rotterdam · 2024 — heden</span>
+                <p data-i18n="about.edu1Desc">Focus op webdevelopment, OOP, databases en projectmatig werken.</p>
+              </div>
+              <div class="timeline-row" data-reveal>
+                <h4 data-i18n="about.edu2Title">Algemene Middelbare School</h4>
+                <span class="timeline-meta" data-i18n="about.edu2Meta">Paramaribo, Suriname · 2022 — 2024</span>
+                <p data-i18n="about.edu2Desc">Scheikunde, natuurkunde, wiskunde, Engels en Nederlands.</p>
+              </div>
+              <div class="timeline-row" data-reveal>
+                <h4 data-i18n="about.workTitle">Medewerker horeca (parttime)</h4>
+                <span class="timeline-meta" data-i18n="about.workMeta">Laurens Horeca · 2025 — heden</span>
+                <p data-i18n="about.workDesc">Naast mijn studie: samenwerken, prioriteren en blijven lachen onder druk.</p>
+              </div>
+            </div>
+
+            <dl class="facts-grid">
+              <div class="fact" data-reveal>
+                <dt data-i18n="about.factLocationLabel">Nu</dt>
+                <dd data-i18n="about.factLocationValue">Rotterdam, Nederland</dd>
+              </div>
+              <div class="fact" data-reveal>
+                <dt data-i18n="about.factLanguagesLabel">Talen</dt>
+                <dd data-i18n="about.factLanguagesValue">Nederlands · Engels</dd>
+              </div>
+              <div class="fact" data-reveal>
+                <dt data-i18n="about.factOffscreenLabel">Buiten het scherm</dt>
+                <dd data-i18n="about.factOffscreenValue">Voetbal · basketbal · F1</dd>
+              </div>
+              <div class="fact" data-reveal>
+                <dt data-i18n="about.factStatusLabel">Status</dt>
+                <dd data-i18n="about.factStatusValue">Open voor stage</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="shell">
+        <div class="section-head">
+          <p class="section-label" data-reveal><span>03</span><span data-i18n="skills.label">Toolkit</span></p>
+          <div class="section-head-grid">
+            <h2 class="d-title" data-reveal data-i18n-html="dark.skillsTitle">Waar ik<br><em>mee bouw.</em></h2>
+            <div class="section-head-side" data-reveal data-reveal-delay="1">
+              <p class="section-intro" data-i18n="skills.intro">Geen percentages of badges — gewoon eerlijk waar ik dagelijks mee werk en waar ik beter in wil worden.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-rows">
+          <article class="skill-row" data-reveal>
+            <span class="num">01</span>
+            <h3 data-i18n="skills.frontend">Front-end</h3>
+            <div class="skill-items">
+              <span data-i18n="skills.frontend1">HTML &amp; CSS</span>
+              <span data-i18n="skills.frontend2">JavaScript</span>
+              <span data-i18n="skills.frontend3">Responsive design</span>
+              <span data-i18n="skills.frontend4">Toegankelijkheid (basis)</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="skill-row" data-reveal>
+            <span class="num">02</span>
+            <h3 data-i18n="skills.backend">Back-end</h3>
+            <div class="skill-items">
+              <span data-i18n="skills.backend1">PHP</span>
+              <span data-i18n="skills.backend2">OOP</span>
+              <span data-i18n="skills.backend3">MySQL &amp; PDO</span>
+              <span data-i18n="skills.backend4">REST API’s</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="skill-row" data-reveal>
+            <span class="num">03</span>
+            <h3 data-i18n="skills.tools">Tools</h3>
+            <div class="skill-items">
+              <span data-i18n="skills.tools1">Git &amp; GitHub</span>
+              <span data-i18n="skills.tools2">VS Code</span>
+              <span data-i18n="skills.tools3">Composer &amp; npm</span>
+              <span data-i18n="skills.tools4">Vercel</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="skill-row" data-reveal>
+            <span class="num">04</span>
+            <h3 data-i18n="skills.ai">AI &amp; data</h3>
+            <div class="skill-items">
+              <span data-i18n="skills.ai1">OpenAI API</span>
+              <span data-i18n="skills.ai2">Node.js &amp; Express</span>
+              <span data-i18n="skills.ai3">Prompting</span>
+              <span data-i18n="skills.ai4">Code-analyse</span>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+
+        <div class="skill-notes">
+          <div class="skill-note skill-note--accent" data-reveal>
+            <span class="skill-note__label" data-i18n="skills.learning">Nu aan het leren</span>
+            <p data-i18n="skills.learningText">Python, Laravel, Filament en TypeScript. Ik leer het liefst door een echt project te bouwen.</p>
+          </div>
+          <div class="skill-note" data-reveal data-reveal-delay="1">
+            <span class="skill-note__label" data-i18n="skills.soft">Samenwerken</span>
+            <p data-i18n="skills.softText">Communicatief, nieuwsgierig, teamgericht en niet bang om initiatief te nemen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="shell">
+        <p class="section-label" data-reveal><span>04</span><span data-i18n="contact.label">Contact</span></p>
+        <div class="contact-grid">
+          <div>
+            <h2 class="contact-title" data-reveal data-i18n-html="dark.contactTitle">Laten we<br><em>praten.</em></h2>
+            <p class="contact-lede" data-reveal data-reveal-delay="1" data-i18n="contact.lede">Ik zoek een stageplek waar ik kan meebouwen aan echte producten. Heb je een plek, een project of gewoon een goede vraag? Mail me.</p>
+            <a class="contact-email" href="mailto:chatoorangthie@gmail.com?subject=Hallo%20Thierry" data-reveal data-reveal-delay="2" data-cursor="Mail">
+              chatoorangthie@gmail.com
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="contact-side" data-reveal data-reveal-delay="2">
+            <p class="availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="contact.availability">Beschikbaar voor stage · Rotterdam en omgeving</span>
+            </p>
+            <div class="contact-links">
+              <a href="https://github.com/ThierryChatoorang" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.github">GitHub</span></a>
+              <a href="https://www.linkedin.com/in/thierry-chatoorang-495844354/" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.linkedin">LinkedIn</span></a>
+              <a href="tel:+31616710854" data-i18n="contact.phone">Telefoon · +31 6 16710854</a>
+              <a href="assets/files/CV-Thierry-Chatoorang.pdf" download><span data-i18n="contact.cv">Download cv (PDF)</span></a>
+              <span data-i18n="contact.response">Meestal binnen twee werkdagen.</span>
+            </div>
+            <p class="contact-note" data-i18n="contact.footerNote">Liever eerst even bellen? Dat kan ook.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Thierry Chatoorang — naar boven">
+            <span class="brand-mark" aria-hidden="true">TC</span>
+            <span class="brand-name">Thierry<br>Chatoorang</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Software developer in wording.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="nav.menuLabel">Menu</h4>
+          <a href="#work" data-i18n="nav.work">Werk</a>
+          <a href="#about" data-i18n="nav.about">Over mij</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="contact.label">Contact</h4>
+          <a href="mailto:chatoorangthie@gmail.com">E-mail</a>
+          <a href="https://github.com/ThierryChatoorang" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/thierry-chatoorang-495844354/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="assets/files/CV-Thierry-Chatoorang.pdf" download data-i18n="nav.cv">CV</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.location">Rotterdam, Nederland</h4>
+          <span><span data-i18n="footer.timeLabel">Lokale tijd</span> · <span data-clock>--:--</span></span>
+          <a class="footer-version" href="index.html"><span data-i18n="footer.switchLight">Bekijk de lichte editie</span> ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">CHATOORANG</div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Thierry Chatoorang. <span data-i18n="footer.rights">Alle rechten voorbehouden.</span></span>
+        <span data-i18n="footer.built">Gebouwd met HTML, CSS en vanilla JavaScript.</span>
+        <a href="#top" class="footer-top-link"><span data-i18n="footer.backTop">Terug naar boven</span> ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Thierry Chatoorang",
+    "jobTitle": "Software Developer",
+    "email": "mailto:chatoorangthie@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rotterdam",
+      "addressCountry": "NL"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Techniek College Rotterdam"
+    },
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "React", "Laravel", "OpenAI"],
+    "sameAs": [
+      "https://github.com/ThierryChatoorang",
+      "https://www.linkedin.com/in/thierry-chatoorang-495844354/"
+    ]
+  }
+  </script>
+</body>
+</html>
+
+
